@@ -1,6 +1,4 @@
-package ua.university;
-
-public class Main {
+public class OrderProcessing {
     public static void main(String[] args) {
 
     }
